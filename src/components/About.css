@@ -1,0 +1,101 @@
+.about-layout {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  gap: 32px;
+  margin-top: 48px;
+  text-align: left;
+}
+
+@media (max-width: 992px) {
+  .about-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+.about-bio {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.about-bio-text {
+  font-size: 1.05rem;
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+
+.about-bullets {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 10px;
+  list-style: none;
+}
+
+.about-bullet-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.about-bullet-icon {
+  color: var(--color-primary);
+  margin-top: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.about-bullet-text {
+  font-size: 0.95rem;
+  color: var(--text-main);
+}
+
+.about-academic-card {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.academic-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: var(--border-radius-md);
+  background: rgba(59, 130, 246, 0.08);
+  color: var(--color-primary);
+  margin-bottom: 8px;
+}
+
+.academic-degree {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.academic-school {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--color-primary);
+}
+
+.academic-meta {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid var(--border-color);
+  padding-top: 16px;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.academic-label {
+  font-weight: 500;
+}
+
+.academic-value {
+  font-family: var(--font-mono);
+  color: var(--color-accent);
+  font-weight: 600;
+}
